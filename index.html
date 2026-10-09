@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">Mariam Almakadma · QA Engineer &amp; HCI student</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="I'm Mariam, a QA engineer in Aarhus. I test web and mobile apps, and the AI inside them, and study Computer Science, specializing in Human-Computer Interaction, at Aarhus University.">
+  <meta name="author" content="Mariam Almakadma">
+  <meta name="theme-color" content="#fff9f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16132b" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mariam Almakadma · QA Engineer &amp; HCI student">
+  <meta property="og:description" content="I test apps, question AI, and study how people use technology.">
+  <meta property="og:url" content="https://mariam-almakadma.github.io/">
+  <meta property="og:image" content="https://mariam-almakadma.github.io/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hi! I'm Mariam: I test apps, question AI, and study how people use technology.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://mariam-almakadma.github.io/">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Runs before first paint: apply the saved theme, and hide the page briefly
+    // when it is about to be translated, so visitors never see the wrong language flash.
+    (function () {
+      var d = document.documentElement, saved = {};
+      d.classList.add('js');
+      try { saved.theme = localStorage.getItem('theme'); saved.lang = localStorage.getItem('lang'); } catch (e) {}
+      if (saved.theme === 'light' || saved.theme === 'dark') d.dataset.theme = saved.theme;
+      var lang = new URLSearchParams(location.search).get('lang') || saved.lang ||
+        ((navigator.languages || [navigator.language])[0] || 'en').slice(0, 2).toLowerCase();
+      if (lang !== 'en') d.classList.add('i18n-pending');
+    })();
+  </script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main" data-i18n-attr="aria-label:nav.label">
+      <a class="logo" href="#home">
+        <span class="logo-blob" aria-hidden="true">M</span>
+        <span class="logo-text">Mariam</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <div class="nav-tools">
+        <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:nav.language"></div>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <g class="sun"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g>
+            <path class="moon" d="M20.4 14.6A8.5 8.5 0 1 1 9.4 3.6a7 7 0 0 0 11 11z"/>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ Hero ============ -->
+    <section id="home" class="hero">
+      <div class="hero-shapes" aria-hidden="true">
+        <span class="shape blob" style="--x:72%;--y:8%;--s:clamp(150px,22vw,290px);--d:22;--dur:13s"><i></i></span>
+        <span class="shape" style="--x:88%;--y:56%;--s:clamp(54px,7vw,92px);--d:38;--dur:9s;--dr:-18deg">
+          <svg viewBox="0 0 100 100"><path class="fill-peach" d="M50 12c4 0 7 2 9 6l30 55c4 8-1 15-9 15H20c-8 0-13-7-9-15l30-55c2-4 5-6 9-6z"/></svg></span>
+        <span class="shape hide-sm" style="--x:73%;--y:72%;--s:clamp(40px,5vw,64px);--d:30;--dur:11s;--dr:30deg">
+          <svg viewBox="0 0 100 100"><rect class="fill-mint" x="18" y="18" width="64" height="64" rx="14" transform="rotate(45 50 50)"/></svg></span>
+        <span class="shape" style="--x:6%;--y:74%;--s:clamp(44px,5vw,70px);--d:26;--dur:10s;--dy:-24px">
+          <svg viewBox="0 0 100 100"><circle class="stroke-butter" cx="50" cy="50" r="36" fill="none" stroke-width="14"/></svg></span>
+        <span class="shape hide-sm" style="--x:46%;--y:4%;--s:clamp(70px,9vw,120px);--d:18;--dur:12s;--dr:8deg">
+          <svg viewBox="0 0 120 40"><path class="stroke-pink" d="M4 22c12-16 22-16 30 0s20 16 28 0 20-16 28 0 18 14 26 0" fill="none" stroke-width="7" stroke-linecap="round"/></svg></span>
+        <span class="shape" style="--x:93%;--y:24%;--s:clamp(28px,3vw,40px);--d:44;--dur:8s;--dr:90deg">
+          <svg viewBox="0 0 100 100"><path class="stroke-sky" d="M50 14v72M14 50h72" stroke-width="18" stroke-linecap="round"/></svg></span>
+        <span class="shape twinkle" style="--x:52%;--y:40%;--s:clamp(26px,3vw,38px);--d:50;--dur:7s">
+          <svg viewBox="0 0 100 100"><path class="fill-butter" d="M50 0c4 30 16 42 50 50-34 8-46 20-50 50-4-30-16-42-50-50 34-8 46-20 50-50z"/></svg></span>
+        <span class="shape hide-sm" style="--x:3%;--y:5%;--s:clamp(22px,2.4vw,30px);--d:34;--dur:9s">
+          <svg viewBox="0 0 100 100"><circle class="fill-lavender" cx="50" cy="50" r="46"/></svg></span>
+      </div>
+
+      <div class="container hero-inner">
+        <p class="hero-kicker" data-i18n="hero.kicker">Mariam Almakadma · Aarhus, Denmark</p>
+        <h1 class="hero-title">
+          <span class="hero-hi" data-i18n="hero.hi">Hi! I'm</span>
+          <span class="hero-name-wrap"><span class="hero-name">Mariam<svg class="scribble" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M6 16C52 6 96 20 148 12s104-6 146 4"/></svg></span><span class="bug" aria-hidden="true"><svg viewBox="0 0 64 64">
+            <defs><radialGradient id="bug-shell" cx="35%" cy="28%" r="80%"><stop class="bug-shell-light" offset="0"/><stop class="bug-shell" offset="1"/></radialGradient></defs>
+            <g class="bug-antenna"><path d="M28 14C26 9 23 7 19 5"/><circle cx="19" cy="5" r="2.6"/></g>
+            <g class="bug-antenna bug-antenna-r"><path d="M36 14C38 9 41 7 45 5"/><circle cx="45" cy="5" r="2.6"/></g>
+            <path class="bug-legs" d="M17 31l-7-3M15 39H8M17 47l-7 4M47 31l7-3M49 39h7M47 47l7 4"/>
+            <circle class="bug-head" cx="32" cy="19" r="9.5"/>
+            <ellipse fill="url(#bug-shell)" cx="32" cy="39" rx="17.5" ry="18"/>
+            <path class="bug-line" d="M32 22.5V55.5"/>
+            <g class="bug-spots"><circle cx="24" cy="33" r="3.3"/><circle cx="40" cy="33" r="3.3"/><circle cx="23.5" cy="44" r="2.7"/><circle cx="40.5" cy="44" r="2.7"/><circle cx="28" cy="51.5" r="2"/><circle cx="36" cy="51.5" r="2"/></g>
+            <ellipse class="bug-shine" cx="24.5" cy="27.5" rx="4.2" ry="2.4" transform="rotate(-32 24.5 27.5)"/>
+            <g class="bug-eyes"><circle cx="28.3" cy="16.5" r="2.8"/><circle cx="35.7" cy="16.5" r="2.8"/></g>
+            <g class="bug-pupils"><circle cx="28.9" cy="17" r="1.35"/><circle cx="36.3" cy="17" r="1.35"/></g>
+          </svg></span></span>
+        </h1>
+        <p class="hero-lead" data-i18n="hero.lead">I test apps, question AI, and study how people use technology.</p>
+
+        <ul class="hero-roles">
+          <li style="--c:var(--pink)" data-i18n="hero.role1">QA Engineer at CoupleGoAI</li>
+          <li style="--c:var(--mint)" data-i18n="hero.role2">QA &amp; Support at WasteHero</li>
+          <li style="--c:var(--lavender)" data-i18n="hero.role3">MSc student in Computer Science (HCI) at Aarhus University</li>
+        </ul>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects">
+            <span data-i18n="hero.ctaWork">See my work</span>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="assets/cv/Mariam-Almakadma-CV.pdf" download>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+            <span data-i18n="hero.ctaCv">Download CV</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ About ============ -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-text reveal">
+          <p class="kicker" data-i18n="about.kicker">About me</p>
+          <h2 class="section-title"><span data-i18n="about.title">Quality, with people in mind</span></h2>
+          <p data-i18n-html="about.p1">I'm a QA engineer in Aarhus, Denmark. At <strong>CoupleGoAI</strong> I lead release testing for an AI-powered app for couples on iOS and Android, and evaluate how its AI answers. At <strong>WasteHero</strong> I test web and mobile apps, fix bugs, and help customers and the bid team.</p>
+          <p data-i18n="about.p2">I'm curious about how individuals, teams and AI solve complex problems together. That's why, in August 2026, I started a master's in Computer Science at Aarhus University, specializing in Human-Computer Interaction.</p>
+          <p data-i18n="about.p3">Before that, I earned a bachelor's in Software Engineering at Kharkiv National University of Radio Electronics. My thesis was about testing a full-stack app from every angle.</p>
+        </div>
+
+        <div class="how reveal">
+          <h3 class="how-title" data-i18n="how.title">How I work</h3>
+          <ul class="how-list" data-stagger>
+            <li class="how-item tilt" style="--c:var(--pink)">
+              <span class="how-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span>
+              <div><h4 data-i18n="how.1.title">Think like the user</h4>
+              <p data-i18n="how.1.text">Every test starts with a person: what are they trying to do, and where could the app let them down?</p></div>
+            </li>
+            <li class="how-item tilt" style="--c:var(--butter)">
+              <span class="how-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></span>
+              <div><h4 data-i18n="how.2.title">Make fuzzy goals testable</h4>
+              <p data-i18n="how.2.text">I turn vague product goals into concrete, measurable test scenarios.</p></div>
+            </li>
+            <li class="how-item tilt" style="--c:var(--sky)">
+              <span class="how-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3c.6 3.2 1.8 4.4 5 5-3.2.6-4.4 1.8-5 5-.6-3.2-1.8-4.4-5-5 3.2-.6 4.4-1.8 5-5z"/><path d="M13.5 17.5l2.5 2.5 5-5"/></svg></span>
+              <div><h4 data-i18n="how.3.title">Use AI, check AI</h4>
+              <p data-i18n="how.3.text">I use AI tools every day for test design and bug analysis, and I validate their output, because AI can quietly lower quality.</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Experience ============ -->
+    <section id="experience" class="section section-alt">
+      <svg class="edge edge-top" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true"><path d="M0 48V24C160 4 320 4 480 20s320 26 480 10 320-24 480-6v20z"/></svg>
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker" data-i18n="exp.kicker">Experience</p>
+          <h2 class="section-title"><span data-i18n="exp.title">Where I've worked</span></h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="tl-item reveal" style="--c:var(--pink)">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <article class="tl-card tilt" data-tilt="2.5">
+              <header class="tl-head">
+                <div>
+                  <h3 class="tl-role" data-i18n="exp.cg.role">QA Engineer</h3>
+                  <p class="tl-company"><a href="https://couplegoai.com/" target="_blank" rel="noopener noreferrer">CoupleGoAI<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></p>
+                </div>
+                <p class="tl-meta"><time datetime="2026-06" data-i18n="exp.cg.date">Jun 2026 – present</time><span data-i18n="exp.place.aarhus">Aarhus, Denmark</span></p>
+              </header>
+              <p class="tl-about" data-i18n="exp.cg.about">A Danish startup at Aarhus University's startup hub, building an AI-powered relationship app for couples.</p>
+              <ul class="tl-points">
+                <li data-i18n="exp.cg.b1">Lead quality assurance and release testing for the iOS and Android apps.</li>
+                <li data-i18n="exp.cg.b2">Validate Android (APK) and iOS (TestFlight) builds with manual functional and regression testing.</li>
+                <li data-i18n="exp.cg.b3">Evaluate the behavior and answer quality of the app's AI features, and what influences the model's answers.</li>
+                <li data-i18n="exp.cg.b4">Apply AI-assisted testing to selected features, and report and track defects in GitHub.</li>
+              </ul>
+              <ul class="tags"><li>iOS</li><li>Android</li><li>TestFlight</li><li data-i18n="tag.aiEval">AI evaluation</li><li>GitHub</li></ul>
+            </article>
+          </li>
+
+          <li class="tl-item reveal" style="--c:var(--mint)">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <article class="tl-card tilt" data-tilt="2.5">
+              <header class="tl-head">
+                <div>
+                  <h3 class="tl-role" data-i18n="exp.wh.role">QA &amp; Support Student Worker</h3>
+                  <p class="tl-company">WasteHero</p>
+                </div>
+                <p class="tl-meta"><time datetime="2025-07" data-i18n="exp.wh.date">Jul 2025 – present</time><span data-i18n="exp.place.aarhus">Aarhus, Denmark</span></p>
+              </header>
+              <p class="tl-about" data-i18n="exp.wh.about">Software for the waste management industry.</p>
+              <ul class="tl-points">
+                <li data-i18n="exp.wh.b1">Test web and mobile apps by hand for functionality and usability.</li>
+                <li data-i18n="exp.wh.b2">Report bugs in Linear (previously Jira), verify fixes and run regression tests.</li>
+                <li data-i18n="exp.wh.b3">Fix bugs and build new functionality in the product codebase.</li>
+                <li data-i18n="exp.wh.b4">Translate product requirements into actionable tasks for developers.</li>
+                <li data-i18n="exp.wh.b5">Help customers, and support the bid team with system setups, materials and product demos.</li>
+                <li data-i18n="exp.wh.b6">Use AI tools daily to speed up test design and bug analysis, and validate what they produce.</li>
+              </ul>
+              <ul class="tags"><li data-i18n="tag.web">Web</li><li data-i18n="tag.mobile">Mobile</li><li>Linear</li><li>Jira</li><li data-i18n="tag.regression">Regression testing</li><li data-i18n="tag.support">Customer support</li></ul>
+            </article>
+          </li>
+
+          <li class="tl-item reveal" style="--c:var(--lavender)">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <article class="tl-card tilt" data-tilt="2.5">
+              <header class="tl-head">
+                <div>
+                  <h3 class="tl-role" data-i18n="exp.vm.role">Software Engineering Intern</h3>
+                  <p class="tl-company">Visometric</p>
+                </div>
+                <p class="tl-meta"><time datetime="2023-09" data-i18n="exp.vm.date">Sep 2023 – Jan 2024</time><span data-i18n="exp.place.horsens">Horsens, Denmark</span></p>
+              </header>
+              <ul class="tl-points">
+                <li data-i18n="exp.vm.b1">Automated processes in the 3D software Blender with Python.</li>
+                <li data-i18n="exp.vm.b2">Built a script that finds duplicate materials in a 3D scene by their naming convention and removes them to free up VRAM.</li>
+                <li data-i18n="exp.vm.b3">Performance-tested the automations to make sure they ran efficiently.</li>
+              </ul>
+              <ul class="tags"><li>Python</li><li>Blender</li><li data-i18n="tag.perf">Performance testing</li></ul>
+            </article>
+          </li>
+        </ol>
+      </div>
+      <svg class="edge edge-bottom" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0v22c180 22 340 26 520 8s340-26 500-6 280 22 420 4V0z"/></svg>
+    </section>
+
+    <!-- ============ Projects ============ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker" data-i18n="proj.kicker">Projects</p>
+          <h2 class="section-title"><span data-i18n="proj.title">Things I've built and tested</span></h2>
+        </header>
+
+        <!-- Materra -->
+        <article class="project project-second reveal">
+          <div class="project-body">
+            <p class="project-tag" data-i18n="mat.tag">Course project · 2026 · team of 2</p>
+            <h3 class="project-title">Materra</h3>
+            <p class="project-sub" data-i18n="mat.sub">AI that recognizes construction waste from a photo</p>
+            <p data-i18n="mat.desc">Upload a photo of construction debris and get the waste type, an ecological score, recycling advice and a PDF report, in under a second on an ordinary CPU.</p>
+            <ul class="check-list">
+              <li data-i18n="mat.b1">Sorts photos into 13 waste types with OpenAI's CLIP model, and sends unclear photos to a human for review</li>
+              <li data-i18n="mat.b2">Reads warning labels with OCR (Tesseract) to catch hazardous waste</li>
+              <li data-i18n="mat.b3">Eco scores based on EU data from Eurostat and the JRC</li>
+              <li data-i18n="mat.b4">Django REST API, PDF reports, Docker, and a dark mode</li>
+            </ul>
+            <ul class="tags"><li>Python</li><li>Django</li><li>DRF</li><li>CLIP</li><li>Tesseract OCR</li><li>ReportLab</li><li>Docker</li></ul>
+            <div class="project-links">
+              <a class="btn btn-small btn-primary" href="https://github.com/mariam-almakadma/Materra" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.5-4-2-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+                <span data-i18n="proj.code">Code on GitHub</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="project-media media-materra">
+            <figure class="frame browser tilt" style="--r:1.5deg">
+              <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+              <button class="zoom" type="button" data-i18n-attr="aria-label:proj.zoom" aria-label="Enlarge screenshot">
+                <img src="assets/img/materra/landing.webp" width="1200" height="577" loading="lazy" decoding="async"
+                     alt="Materra landing page: automatic and accurate classification of construction waste" data-i18n-attr="alt:mat.alt.landing">
+              </button>
+            </figure>
+            <figure class="frame paper tilt" style="--r:-5deg">
+              <button class="zoom" type="button" data-i18n-attr="aria-label:proj.zoom" aria-label="Enlarge screenshot">
+                <img src="assets/img/materra/pdf-report.webp" width="605" height="460" loading="lazy" decoding="async"
+                     alt="Materra PDF report: glass recognized with 99.9% confidence and an eco score of 8 out of 10" data-i18n-attr="alt:mat.alt.report">
+              </button>
+            </figure>
+          </div>
+        </article>
+
+        <!-- Naviria (featured) -->
+        <article class="project project-featured reveal">
+          <div class="project-body">
+            <p class="project-tag" data-i18n="navi.tag">Bachelor thesis · 2025 · team of 4</p>
+            <h3 class="project-title">Naviria</h3>
+            <p class="project-sub" data-i18n="navi.sub">A gamified app for goals and habits, tested from every angle</p>
+            <p data-i18n="navi.desc">Naviria helps people reach their goals with tasks, XP, levels, achievements, friends and an AI assistant that turns a sentence into a task. Four of us built it: a backend API, a React website and an Android app. I was the team's tester and owned quality across all three parts.</p>
+          </div>
+
+          <div class="project-media media-naviria">
+            <figure class="frame browser tilt" style="--r:-2deg">
+              <div class="browser-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+              <button class="zoom" type="button" data-i18n-attr="aria-label:proj.zoom" aria-label="Enlarge screenshot">
+                <img src="assets/img/naviria/analytics-web.webp" width="1200" height="599" loading="lazy" decoding="async"
+                     alt="Naviria website: statistics page with a pie chart of completed goals by category" data-i18n-attr="alt:navi.alt.web">
+              </button>
+            </figure>
+            <figure class="frame phone phone-a tilt" style="--r:5deg">
+              <button class="zoom" type="button" data-i18n-attr="aria-label:proj.zoom" aria-label="Enlarge screenshot">
+                <img src="assets/img/naviria/ai-task-mobile.webp" width="420" height="887" loading="lazy" decoding="async"
+                     alt="Naviria Android app: the AI assistant creates a task from a chat message" data-i18n-attr="alt:navi.alt.ai">
+              </button>
+            </figure>
+            <figure class="frame phone phone-b tilt" style="--r:-6deg">
+              <button class="zoom" type="button" data-i18n-attr="aria-label:proj.zoom" aria-label="Enlarge screenshot">
+                <img src="assets/img/naviria/analytics-mobile.webp" width="335" height="748" loading="lazy" decoding="async"
+                     alt="Naviria Android app: personal statistics with a donut chart" data-i18n-attr="alt:navi.alt.stats">
+              </button>
+            </figure>
+          </div>
+
+          <div class="project-details">
+            <ul class="test-grid" data-stagger>
+              <li class="test-tile tilt" style="--c:var(--lavender)">
+                <span class="tt-layer" data-i18n="navi.t1.layer">API &amp; backend</span>
+                <span class="tt-num" data-number="398">398</span>
+                <span class="tt-label" data-i18n="navi.t1.label">NUnit unit and integration tests</span>
+              </li>
+              <li class="test-tile tilt" style="--c:var(--mint)">
+                <span class="tt-layer" data-i18n="navi.t2.layer">Website</span>
+                <span class="tt-num" data-number="27">27</span>
+                <span class="tt-label" data-i18n="navi.t2.label">Cypress end-to-end tests in Chrome and Edge</span>
+              </li>
+              <li class="test-tile tilt" style="--c:var(--peach)">
+                <span class="tt-layer" data-i18n="navi.t3.layer">Android app</span>
+                <span class="tt-num" data-number="12">12</span>
+                <span class="tt-label" data-i18n="navi.t3.label">UI tests, plus manual testing on emulators and real phones</span>
+              </li>
+              <li class="test-tile tilt" style="--c:var(--sky)">
+                <span class="tt-layer" data-i18n="navi.t4.layer">Performance</span>
+                <span class="tt-num" data-number="1000">1,000</span>
+                <span class="tt-label" data-i18n="navi.t4.label">simulated users in Apache JMeter load tests</span>
+              </li>
+            </ul>
+            <div class="details-row">
+              <div class="load-test">
+                <h4 data-i18n="navi.load.title">What the load tests showed</h4>
+                <ul>
+                  <li data-i18n-html="navi.load.1"><b>0% errors</b> and an Apdex score of ≈ 1.0 up to 400 users</li>
+                  <li data-i18n-html="navi.load.2"><b>Under 314 ms</b> average response time</li>
+                  <li data-i18n-html="navi.load.3"><b>Found the limit:</b> 5.4% errors at 1,000 users</li>
+                </ul>
+              </div>
+              <div class="details-side">
+                <p class="project-also" data-i18n="navi.also">I also analyzed the requirements and competing apps, wrote the test plan and test documentation, tested every main API endpoint by hand in Swagger and Postman, and managed the defect lifecycle.</p>
+                <ul class="tags"><li>ASP.NET Core</li><li>MongoDB</li><li>React</li><li>Kotlin · Jetpack Compose</li><li>NUnit</li><li>Moq</li><li>Cypress</li><li>Apache JMeter</li><li>Swagger</li><li>Postman</li></ul>
+                <div class="project-links">
+                  <a class="btn btn-small btn-primary" href="https://github.com/mariam-almakadma/Naviria" target="_blank" rel="noopener noreferrer">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.5-4-2-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+                    <span data-i18n="proj.code">Code on GitHub</span>
+                  </a>
+                  <a class="btn btn-small btn-ghost" href="https://github.com/mariam-almakadma/2025_B_PI_PZPI-21-1_Almakadma_M_I" target="_blank" rel="noopener noreferrer">
+                    <span data-i18n="navi.thesis">Thesis slides &amp; video (in Ukrainian)</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ Skills, languages, education ============ -->
+    <section id="skills" class="section section-tinted">
+      <svg class="edge edge-top" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true"><path d="M0 48V26c200-24 380-22 560-6s340 20 520 2 260-18 360-4v30z"/></svg>
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="kicker" data-i18n="skills.kicker">Toolbox</p>
+          <h2 class="section-title"><span data-i18n="skills.title">What I work with</span></h2>
+        </header>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal" style="--c:var(--pink)">
+            <h3 data-i18n="skills.g1">Testing &amp; QA</h3>
+            <ul class="chips" data-stagger>
+              <li data-i18n="skill.manual">Manual &amp; exploratory testing</li>
+              <li data-i18n="skill.regression">Regression &amp; release testing</li>
+              <li data-i18n="skill.planning">Test planning &amp; documentation</li>
+              <li data-i18n="skill.api">API testing</li>
+              <li data-i18n="skill.aiEval">AI output evaluation</li>
+              <li>Cypress</li><li>NUnit</li><li>JUnit</li><li>Moq</li><li>Apache JMeter</li>
+              <li>Swagger</li><li>Postman</li><li>Android Studio</li><li>TestFlight</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal" style="--c:var(--lavender)">
+            <h3 data-i18n="skills.g2">Code &amp; data</h3>
+            <ul class="chips" data-stagger>
+              <li>Python</li><li>JavaScript</li><li>TypeScript</li><li>Node.js</li><li>Express.js</li>
+              <li>React</li><li>C#</li><li>Django</li><li>SQL</li><li>PostgreSQL</li><li>Elasticsearch</li>
+              <li>REST APIs</li><li>HTML &amp; CSS</li><li>Git</li><li>Docker</li>
+            </ul>
+          </div>
+          <div class="skill-card reveal" style="--c:var(--mint)">
+            <h3 data-i18n="skills.g3">Ways of working</h3>
+            <ul class="chips" data-stagger>
+              <li data-i18n="skill.agile">Agile &amp; Kanban</li><li>Linear</li><li>Jira</li><li>GitHub</li>
+              <li data-i18n="skill.support">Customer support</li>
+              <li data-i18n="skill.demos">Product demos</li>
+              <li data-i18n="skill.aiWork">AI-assisted workflows</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="duo">
+          <div class="reveal">
+            <h3 class="sub-title" data-i18n="lang.title">Languages</h3>
+            <ul class="lang-list" data-stagger>
+              <li class="lang-item tilt" style="--c:var(--butter)">
+                <span class="lang-name" data-i18n="lang.uk">Ukrainian</span>
+                <span class="lang-level" data-i18n="lang.uk.level">Native</span>
+                <span class="lang-dots" aria-hidden="true" style="--n:5"></span>
+              </li>
+              <li class="lang-item tilt" style="--c:var(--sky)">
+                <span class="lang-name" data-i18n="lang.en">English</span>
+                <span class="lang-level" data-i18n="lang.en.level">Fluent · C1 (Cambridge CAE, 2025)</span>
+                <span class="lang-dots" aria-hidden="true" style="--n:4"></span>
+              </li>
+              <li class="lang-item tilt" style="--c:var(--peach)">
+                <span class="lang-name" data-i18n="lang.da">Danish</span>
+                <span class="lang-level" data-i18n="lang.da.level">Upper intermediate · Prøve i Dansk 3 (2024)</span>
+                <span class="lang-dots" aria-hidden="true" style="--n:3"></span>
+              </li>
+            </ul>
+          </div>
+          <div class="reveal">
+            <h3 class="sub-title" data-i18n="edu.title">Education</h3>
+            <ul class="edu-list">
+              <li class="edu-item" style="--c:var(--lavender)">
+                <span class="edu-date">2026 – 2028</span>
+                <span class="edu-name" data-i18n="edu.msc">MSc in Computer Science, specializing in Human-Computer Interaction</span>
+                <span class="edu-school" data-i18n="edu.au">Aarhus University</span>
+              </li>
+              <li class="edu-item" style="--c:var(--mint)">
+                <span class="edu-date">2021 – 2025</span>
+                <span class="edu-name" data-i18n="edu.bsc">BSc in Software Engineering</span>
+                <span class="edu-school">Kharkiv National University of Radio Electronics</span>
+                <span class="edu-grade" data-i18n="edu.grade">Grade average 90.96 / 100</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <svg class="edge edge-bottom" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0v20c160 24 360 28 560 8s360-24 540-4 240 20 340 6V0z"/></svg>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-shapes" aria-hidden="true">
+            <span class="cs cs1"></span><span class="cs cs2"></span><span class="cs cs3"></span>
+          </div>
+          <p class="kicker" data-i18n="contact.kicker">Contact</p>
+          <h2 class="contact-title" data-i18n="contact.title">Let's talk!</h2>
+          <p class="contact-text" data-i18n="contact.text">Want to talk about testing, AI, or how people use technology? I'd love to hear from you.</p>
+          <p class="email-text" id="email-text" data-u="mariam.almakadma.85" data-d="gmail.com"></p>
+          <div class="contact-actions">
+            <button class="btn btn-primary" id="email-copy" type="button" hidden>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+              <span class="copy-label" data-i18n="contact.copy" aria-live="polite">Copy email</span>
+            </button>
+          </div>
+          <ul class="contact-links">
+            <li><a href="https://www.linkedin.com/in/mariam-almakadma" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"/></svg>LinkedIn</a></li>
+            <li><a href="https://github.com/mariam-almakadma" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4 1.5-4-2-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a></li>
+            <li><a href="assets/cv/Mariam-Almakadma-CV.pdf" download>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span data-i18n="contact.cv">Download CV</span></a></li>
+          </ul>
+          <noscript><p class="email-text">mariam.almakadma.85 [at] gmail.com</p></noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Mariam Almakadma · <span data-i18n="footer.made">Designed, built and tested in Aarhus</span></p>
+      <p class="footer-qa" data-i18n="footer.qa">Tested in 2 languages × 2 themes ✓</p>
+      <a class="to-top" href="#home" data-i18n="footer.top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox">
+    <form method="dialog"><button class="lightbox-close" type="submit" aria-label="Close" data-i18n-attr="aria-label:lightbox.close">×</button></form>
+  </dialog>
+</body>
+</html>
