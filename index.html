@@ -68,7 +68,6 @@
     <!-- ============ Hero ============ -->
     <section id="home" class="hero">
       <div class="hero-shapes" aria-hidden="true">
-        <span class="shape blob" style="--x:72%;--y:8%;--s:clamp(150px,22vw,290px);--d:22;--dur:13s"><i></i></span>
         <span class="shape" style="--x:88%;--y:56%;--s:clamp(54px,7vw,92px);--d:38;--dur:9s;--dr:-18deg">
           <svg viewBox="0 0 100 100"><path class="fill-peach" d="M50 12c4 0 7 2 9 6l30 55c4 8-1 15-9 15H20c-8 0-13-7-9-15l30-55c2-4 5-6 9-6z"/></svg></span>
         <span class="shape hide-sm" style="--x:73%;--y:72%;--s:clamp(40px,5vw,64px);--d:30;--dur:11s;--dr:30deg">
@@ -86,40 +85,47 @@
       </div>
 
       <div class="container hero-inner">
-        <p class="hero-kicker" data-i18n="hero.kicker">Mariam Almakadma · Aarhus, Denmark</p>
-        <h1 class="hero-title">
-          <span class="hero-hi" data-i18n="hero.hi">Hi! I'm</span>
-          <span class="hero-name-wrap"><span class="hero-name">Mariam<svg class="scribble" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M6 16C52 6 96 20 148 12s104-6 146 4"/></svg></span><span class="bug" aria-hidden="true"><svg viewBox="0 0 64 64">
-            <defs><radialGradient id="bug-shell" cx="35%" cy="28%" r="80%"><stop class="bug-shell-light" offset="0"/><stop class="bug-shell" offset="1"/></radialGradient></defs>
-            <g class="bug-antenna"><path d="M28 14C26 9 23 7 19 5"/><circle cx="19" cy="5" r="2.6"/></g>
-            <g class="bug-antenna bug-antenna-r"><path d="M36 14C38 9 41 7 45 5"/><circle cx="45" cy="5" r="2.6"/></g>
-            <path class="bug-legs" d="M17 31l-7-3M15 39H8M17 47l-7 4M47 31l7-3M49 39h7M47 47l7 4"/>
-            <circle class="bug-head" cx="32" cy="19" r="9.5"/>
-            <ellipse fill="url(#bug-shell)" cx="32" cy="39" rx="17.5" ry="18"/>
-            <path class="bug-line" d="M32 22.5V55.5"/>
-            <g class="bug-spots"><circle cx="24" cy="33" r="3.3"/><circle cx="40" cy="33" r="3.3"/><circle cx="23.5" cy="44" r="2.7"/><circle cx="40.5" cy="44" r="2.7"/><circle cx="28" cy="51.5" r="2"/><circle cx="36" cy="51.5" r="2"/></g>
-            <ellipse class="bug-shine" cx="24.5" cy="27.5" rx="4.2" ry="2.4" transform="rotate(-32 24.5 27.5)"/>
-            <g class="bug-eyes"><circle cx="28.3" cy="16.5" r="2.8"/><circle cx="35.7" cy="16.5" r="2.8"/></g>
-            <g class="bug-pupils"><circle cx="28.9" cy="17" r="1.35"/><circle cx="36.3" cy="17" r="1.35"/></g>
-          </svg></span></span>
-        </h1>
-        <p class="hero-lead" data-i18n="hero.lead">I test apps, question AI, and study how people use technology.</p>
+        <figure class="hero-photo">
+          <img src="assets/img/mariam.webp" width="720" height="720" fetchpriority="high" decoding="async"
+               alt="Portrait of Mariam Almakadma" data-i18n-attr="alt:hero.photoAlt">
+        </figure>
 
-        <ul class="hero-roles">
-          <li style="--c:var(--pink)" data-i18n="hero.role1">QA Engineer at CoupleGoAI</li>
-          <li style="--c:var(--mint)" data-i18n="hero.role2">QA &amp; Support at WasteHero</li>
-          <li style="--c:var(--lavender)" data-i18n="hero.role3">MSc student in Computer Science (HCI) at Aarhus University</li>
-        </ul>
+        <div class="hero-text">
+          <p class="hero-kicker" data-i18n="hero.kicker">Mariam Almakadma · Aarhus, Denmark</p>
+          <h1 class="hero-title">
+            <span class="hero-hi" data-i18n="hero.hi">Hi! I'm</span>
+            <span class="hero-name-wrap"><span class="hero-name">Mariam<svg class="scribble" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M6 16C52 6 96 20 148 12s104-6 146 4"/></svg></span><span class="bug" aria-hidden="true"><svg viewBox="0 0 64 64">
+              <defs><radialGradient id="bug-shell" cx="35%" cy="28%" r="80%"><stop class="bug-shell-light" offset="0"/><stop class="bug-shell" offset="1"/></radialGradient></defs>
+              <g class="bug-antenna"><path d="M28 14C26 9 23 7 19 5"/><circle cx="19" cy="5" r="2.6"/></g>
+              <g class="bug-antenna bug-antenna-r"><path d="M36 14C38 9 41 7 45 5"/><circle cx="45" cy="5" r="2.6"/></g>
+              <path class="bug-legs" d="M17 31l-7-3M15 39H8M17 47l-7 4M47 31l7-3M49 39h7M47 47l7 4"/>
+              <circle class="bug-head" cx="32" cy="19" r="9.5"/>
+              <ellipse fill="url(#bug-shell)" cx="32" cy="39" rx="17.5" ry="18"/>
+              <path class="bug-line" d="M32 22.5V55.5"/>
+              <g class="bug-spots"><circle cx="24" cy="33" r="3.3"/><circle cx="40" cy="33" r="3.3"/><circle cx="23.5" cy="44" r="2.7"/><circle cx="40.5" cy="44" r="2.7"/><circle cx="28" cy="51.5" r="2"/><circle cx="36" cy="51.5" r="2"/></g>
+              <ellipse class="bug-shine" cx="24.5" cy="27.5" rx="4.2" ry="2.4" transform="rotate(-32 24.5 27.5)"/>
+              <g class="bug-eyes"><circle cx="28.3" cy="16.5" r="2.8"/><circle cx="35.7" cy="16.5" r="2.8"/></g>
+              <g class="bug-pupils"><circle cx="28.9" cy="17" r="1.35"/><circle cx="36.3" cy="17" r="1.35"/></g>
+            </svg></span></span>
+          </h1>
+          <p class="hero-lead" data-i18n="hero.lead">I test apps, question AI, and study how people use technology.</p>
 
-        <div class="hero-cta">
-          <a class="btn btn-primary" href="#projects">
-            <span data-i18n="hero.ctaWork">See my work</span>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
-          </a>
-          <a class="btn btn-ghost" href="assets/cv/Mariam-Almakadma-CV.pdf" download>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-            <span data-i18n="hero.ctaCv">Download CV</span>
-          </a>
+          <ul class="hero-roles">
+            <li style="--c:var(--pink)" data-i18n="hero.role1">QA Engineer at CoupleGoAI</li>
+            <li style="--c:var(--mint)" data-i18n="hero.role2">QA &amp; Support at WasteHero</li>
+            <li style="--c:var(--lavender)" data-i18n="hero.role3">MSc student in Computer Science (HCI) at Aarhus University</li>
+          </ul>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">
+              <span data-i18n="hero.ctaWork">See my work</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="assets/cv/Mariam-Almakadma-CV.pdf" download>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+              <span data-i18n="hero.ctaCv">Download CV</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>

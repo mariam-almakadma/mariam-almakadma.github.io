@@ -43,6 +43,7 @@ window.I18N = {
     'hero.role3': 'Kandidatstuderende i datalogi (HCI) på Aarhus Universitet',
     'hero.ctaWork': 'Se mit arbejde',
     'hero.ctaCv': 'Hent CV (på engelsk)',
+    'hero.photoAlt': 'Portræt af Mariam Almakadma',
 
     // About
     'about.kicker': 'Om mig',
